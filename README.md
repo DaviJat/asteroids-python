@@ -36,7 +36,3 @@ The game was made for **Windows** and requires Python 3.
 3. Enlarge the terminal window, so that the whole screen fits.
 
 In VS Code, you can also open `asteroids.py` with the Python extension installed and use the run button.
-
-## License
-
-[MIT](LICENSE)
