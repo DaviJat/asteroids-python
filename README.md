@@ -1,38 +1,40 @@
-# Asteroids in Python
+# Asteroids em Python
 
-A version of the classic Asteroids game that runs in the terminal, written in Python. It was my first PBL project at the State University of Feira de Santana (UEFS), developed for the Algorithms I course.
+**Português** | [English](README.en.md)
 
-![Asteroids running in the terminal](https://user-images.githubusercontent.com/91758001/222742980-643e5b5c-5c63-4e07-8840-1727dabdc011.png)
+Versão do clássico jogo Asteroids para o terminal, escrita em Python. Foi meu primeiro projeto PBL na Universidade Estadual de Feira de Santana (UEFS), desenvolvido na disciplina de Algoritmos I.
 
-## How to play
+![Asteroids em execução no terminal](https://user-images.githubusercontent.com/91758001/222742980-643e5b5c-5c63-4e07-8840-1727dabdc011.png)
 
-| Key | Action |
+## Como jogar
+
+| Tecla | Ação |
 | --- | --- |
-| `←` `→` | Move the ship |
-| `Space` | Fire |
-| `Esc` | End the game |
+| `←` `→` | Move a nave |
+| `Espaço` | Atira |
+| `Esc` | Encerra o jogo |
 
-- Each destroyed asteroid is worth 10 points.
-- Only one projectile can be on screen at a time.
-- The game ends when 10 asteroids get past the ship or when one hits it.
-- The five best scores are kept until the game is closed.
+- Cada asteroide destruído vale 10 pontos.
+- Só pode haver um projétil na tela por vez.
+- O jogo termina quando 10 asteroides passam pela nave ou quando um deles a atinge.
+- As cinco melhores pontuações ficam salvas até o jogo ser fechado.
 
-## How to run
+## Como executar
 
-The game was made for **Windows** and requires Python 3.
+O jogo foi feito para **Windows** e requer Python 3.
 
-1. Install the `keyboard` library:
+1. Instale a biblioteca `keyboard`:
 
    ```bash
    pip install keyboard
    ```
 
-2. Run the game:
+2. Inicie o jogo:
 
    ```bash
    python asteroids.py
    ```
 
-3. Enlarge the terminal window, so that the whole screen fits.
+3. Aumente a janela do terminal, para que a tela inteira apareça.
 
-In VS Code, you can also open `asteroids.py` with the Python extension installed and use the run button.
+No VS Code, você também pode abrir `asteroids.py` com a extensão do Python instalada e usar o botão de execução.
