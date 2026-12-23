@@ -1,19 +1,38 @@
-# asteroids-python
-My first Python version of the game Asteroids for Terminal.
+# Asteroids in Python
 
+A version of the classic Asteroids game that runs in the terminal, written in Python. It was my first PBL project at the State University of Feira de Santana (UEFS), developed for the Algorithms I course.
 
-## How to run on VS Code:
+![Asteroids running in the terminal](https://user-images.githubusercontent.com/91758001/222742980-643e5b5c-5c63-4e07-8840-1727dabdc011.png)
 
-- Install python extension
-![image](https://user-images.githubusercontent.com/91758001/222738956-5b4d2b82-da9c-4125-ab9e-8804bd4f83b0.png)
+## How to play
 
-- Run python file<br/>
-![image](https://user-images.githubusercontent.com/91758001/222739227-75cedcbe-48e8-441e-8fb3-ba513facc6e6.png)
+| Key | Action |
+| --- | --- |
+| `←` `→` | Move the ship |
+| `Space` | Fire |
+| `Esc` | End the game |
 
-- Expand terminal tab for better gameplay<br/>
-![image](https://user-images.githubusercontent.com/91758001/222742980-643e5b5c-5c63-4e07-8840-1727dabdc011.png)
+- Each destroyed asteroid is worth 10 points.
+- Only one projectile can be on screen at a time.
+- The game ends when 10 asteroids get past the ship or when one hits it.
+- The five best scores are kept until the game is closed.
 
-## How to run on cmd:
+## How to run
 
-- Open the folder in the terminal and run the command: 
-```python asteroids.py```
+The game was made for **Windows** and requires Python 3.
+
+1. Install the `keyboard` library:
+
+   ```bash
+   pip install keyboard
+   ```
+
+2. Run the game:
+
+   ```bash
+   python asteroids.py
+   ```
+
+3. Enlarge the terminal window, so that the whole screen fits.
+
+In VS Code, you can also open `asteroids.py` with the Python extension installed and use the run button.
